@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="OfferLab — 为你的下一场面试做好准备。"><meta name="theme-color" content="#f5f7fb"><title>OfferLab · AI 面试实验室</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<a class="brand" href="#home" aria-label="OfferLab 首页"><div class="logo"><span></span><span></span><span></span></div><div><strong>Offer<span>Lab</span></strong><small>AI 面试实验室</small></div></a>
+<div class="nav-section">工作台</div>
+<nav id="nav"><a href="#home" data-view="home"><span class="ico">⌂</span>首页</a><a href="#interview" data-view="interview"><span class="ico">◉</span>模拟面试</a><a href="#reverse" data-view="reverse"><span class="ico">⇄</span>反向面试</a><a href="#history" data-view="history"><span class="ico">▤</span>面试记录</a></nav>
+<div class="nav-section">其他</div><nav><a href="#settings" data-view="settings"><span class="ico">⚙</span>模型设置</a><a href="#feedback" data-view="feedback"><span class="ico">✎</span>意见反馈</a></nav>
+<div class="side-bottom"><div class="mode-stamp"><span class="dot"></span><div><strong id="sideMode">本地演示模式</strong><small id="sideModeHint">无需 API，即刻体验</small></div></div><div class="side-foot">OfferLab · v1.0</div></div>
+</aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="展开导航">☰</button><div class="breadcrumb">工作台 <span>/</span> <b id="crumb">首页</b></div><button class="plain small" id="statusBtn"><span class="dot"></span><span id="topMode">本地演示</span></button><div class="avatar" title="求职者">L</div></header>
+<main id="root" tabindex="-1"></main>
+<footer>OfferLab <span>·</span> 让每一次练习，都离理想工作更近一点。</footer>
+</div></div>
+<div id="toast" role="status"></div>
+<script src="app.js" defer></script>
+</body></html>
